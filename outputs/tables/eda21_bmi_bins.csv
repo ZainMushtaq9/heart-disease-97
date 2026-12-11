@@ -1,0 +1,5 @@
+BMI band,count,heart_disease_rate
+Underweight,5114,0.0784
+Normal,97778,0.0648
+Overweight,114355,0.0874
+Obese,102548,0.1037

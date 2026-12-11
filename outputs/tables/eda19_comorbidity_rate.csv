@@ -1,0 +1,15 @@
+factor,Stroke,count,heart_disease_rate,Diabetic,Asthma,KidneyDisease,SkinCancer,DiffWalking
+Stroke,No,307726,0.0747,,,,,
+Stroke,Yes,12069,0.3637,,,,,
+Diabetic,,269653,0.065,No,,,,
+Diabetic,,6781,0.1164,"No, borderline diabetes",,,,
+Diabetic,,40802,0.2195,Yes,,,,
+Diabetic,,2559,0.0422,Yes (during pregnancy),,,,
+Asthma,,276923,0.081,,No,,,
+Asthma,,42872,0.1151,,Yes,,,
+KidneyDisease,,308016,0.0777,,,No,,
+KidneyDisease,,11779,0.2933,,,Yes,,
+SkinCancer,,289976,0.0772,,,,No,
+SkinCancer,,29819,0.167,,,,Yes,
+DiffWalking,,275385,0.063,,,,,No
+DiffWalking,,44410,0.2258,,,,,Yes

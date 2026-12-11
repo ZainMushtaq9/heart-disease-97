@@ -1,0 +1,7 @@
+factor,Smoking,count,heart_disease_rate,AlcoholDrinking,PhysicalActivity
+Smoking,No,187887,0.0603,,
+Smoking,Yes,131908,0.1216,,
+AlcoholDrinking,,298018,0.088,No,
+AlcoholDrinking,,21777,0.0524,Yes,
+PhysicalActivity,,71838,0.1376,,No
+PhysicalActivity,,247957,0.0705,,Yes

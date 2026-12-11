@@ -1,0 +1,18 @@
+Feature,Correlation with HeartDisease
+AgeCategory,0.233
+DiffWalking,0.201
+Stroke,0.197
+PhysicalHealth,0.171
+Diabetic,0.169
+KidneyDisease,0.145
+Smoking,0.108
+PhysicalActivity,-0.1
+SkinCancer,0.093
+Sex,0.07
+BMI,0.052
+Asthma,0.041
+Race,0.035
+AlcoholDrinking,-0.032
+MentalHealth,0.029
+GenHealth,-0.011
+SleepTime,0.008

@@ -1,0 +1,31 @@
+Model,Rank,Feature,Importance
+HistGradientBoosting,1,age_mid,0.1101
+HistGradientBoosting,2,GenHealth,0.0563
+HistGradientBoosting,3,comorbidity_count,0.0336
+HistGradientBoosting,4,Sex,0.0326
+HistGradientBoosting,5,Stroke,0.0242
+HistGradientBoosting,6,Race,0.0061
+HistGradientBoosting,7,AgeCategory,0.0037
+HistGradientBoosting,8,Smoking,0.0034
+HistGradientBoosting,9,KidneyDisease,0.0034
+HistGradientBoosting,10,Diabetic,0.0026
+XGBoost,1,num__age_mid,0.0986
+XGBoost,2,num__comorbidity_count,0.0879
+XGBoost,3,cat__DiffWalking_No,0.0853
+XGBoost,4,cat__AgeCategory_80 or older,0.0652
+XGBoost,5,cat__GenHealth_Very good,0.0555
+XGBoost,6,cat__Asthma_Yes,0.0552
+XGBoost,7,cat__GenHealth_Excellent,0.055
+XGBoost,8,cat__AgeCategory_75-79,0.0536
+XGBoost,9,cat__Stroke_No,0.0417
+XGBoost,10,cat__Sex_Male,0.0416
+LightGBM,1,num__BMI,1819.0
+LightGBM,2,num__age_mid,930.0
+LightGBM,3,num__unhealthy_days,620.0
+LightGBM,4,num__SleepTime,501.0
+LightGBM,5,cat__Sex_Female,391.0
+LightGBM,6,num__PhysicalHealth,375.0
+LightGBM,7,num__MentalHealth,370.0
+LightGBM,8,num__sleep_deviation,299.0
+LightGBM,9,cat__Smoking_No,271.0
+LightGBM,10,num__comorbidity_count,264.0

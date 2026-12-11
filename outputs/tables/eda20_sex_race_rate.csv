@@ -1,0 +1,9 @@
+factor,Sex,count,heart_disease_rate,Race
+Sex,Female,167805,0.0669,
+Sex,Male,151990,0.1062,
+Race,,5202,0.1042,American Indian/Alaskan Native
+Race,,8068,0.033,Asian
+Race,,22939,0.0754,Black
+Race,,27446,0.0526,Hispanic
+Race,,10928,0.0811,Other
+Race,,245212,0.0918,White

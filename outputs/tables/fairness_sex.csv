@@ -1,0 +1,3 @@
+Sex,n,Heart disease (true),Accuracy,Recall,Precision
+Male,28243,3214,0.889,0.1083,0.564
+Female,32101,2238,0.9311,0.0523,0.5625

@@ -1,0 +1,5 @@
+Bad physical-health days,count,heart_disease_rate
+0 days,226589,0.0636
+1-7 days,51959,0.0894
+8-14 days,10231,0.1398
+15-30 days,31016,0.2217
