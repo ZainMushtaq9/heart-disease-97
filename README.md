@@ -44,3 +44,9 @@ CDC BRFSS 2020 survey responses, cleaned file `heart_2020_cleaned.csv`: 319,795 
 ## Rerunning
 
 Python 3.12.3 — install the pinned environment with `pip install -r requirements.txt` (NumPy, pandas, Matplotlib, Seaborn, scikit-learn, XGBoost and LightGBM). Place `heart_2020_cleaned.csv` in the same folder as the notebook and run it top to bottom — it regenerates `results_summary.csv`. All random seeds are fixed (`random_state=42`), so a rerun gives the same numbers.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Heart Disease Prediction](https://zainmushtaq9.github.io/projects/heart-disease-prediction.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
